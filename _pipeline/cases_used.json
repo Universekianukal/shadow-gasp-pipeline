@@ -1439,6 +1439,11 @@
    "videoId": null,
    "case": "Disappearance of Trevor Deely (2000, Dublin)",
    "publishedAt": "2027-01-01"
+  },
+  {
+   "videoId": null,
+   "case": "Sinking of the Rainbow Warrior (1985, Auckland)",
+   "publishedAt": "2027-01-02"
   }
  ]
 }
